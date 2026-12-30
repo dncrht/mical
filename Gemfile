@@ -38,7 +38,11 @@ gem "bootsnap", require: false
 # Use Sass to process CSS
 gem "sassc-rails"
 
+gem 'csv'
+gem 'base64'
+gem 'bigdecimal'
 gem 'bootstrap'
+gem 'mutex_m'
 
 gem 'dotenv-rails'
 
