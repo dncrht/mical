@@ -297,7 +297,7 @@ GEM
       actionpack (>= 5.2)
       activesupport (>= 5.2)
       sprockets (>= 3.0.0)
-    sqlite3 (1.7.3)
+    sqlite3 (2.12.0)
       mini_portile2 (~> 2.8.0)
     stimulus-rails (1.1.0)
       railties (>= 6.0.0)
@@ -368,7 +368,7 @@ DEPENDENCIES
   sal-engine
   sassc-rails
   sprockets-rails
-  sqlite3 (~> 1.4)
+  sqlite3
   stimulus-rails
   timecop
   turbo-rails
