@@ -1,5 +1,5 @@
 class NavigationCell < Cell::ViewModel
-  include Rails.application.routes.url_helpers
+  include ::Rails.application.routes.url_helpers
 
   def current_tab(this_tab = nil)
     (tab == this_tab) ? 'active' : nil

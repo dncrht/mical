@@ -1,5 +1,5 @@
 class MonthCell < Cell::ViewModel
-  include Rails.application.routes.url_helpers
+  include ::Rails.application.routes.url_helpers
 
   def table
     out = ''

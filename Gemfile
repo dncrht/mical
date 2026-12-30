@@ -4,7 +4,7 @@ git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 ruby File.read('.ruby-version').chomp
 
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
-gem "rails", "~> 7.0.2", ">= 7.0.2.2"
+gem "rails"
 
 # The original asset pipeline for Rails [https://github.com/rails/sprockets-rails]
 gem "sprockets-rails"
@@ -13,7 +13,7 @@ gem 'pg'
 gem "sqlite3"
 
 # Use the Puma web server [https://github.com/puma/puma]
-gem "puma", "~> 5.0"
+gem "puma"
 
 # Hotwire's SPA-like page accelerator [https://turbo.hotwired.dev]
 gem "turbo-rails"
@@ -39,17 +39,14 @@ gem "bootsnap", require: false
 gem "sassc-rails"
 
 gem 'csv'
-gem 'base64'
-gem 'bigdecimal'
 gem 'bootstrap'
-gem 'mutex_m'
 
 gem 'dotenv-rails'
 
-gem 'hamlit'
+gem 'haml'
 
 gem 'cells-rails'
-gem 'cells-hamlit'
+gem 'cells-haml'
 
 gem 'sal-engine'
 
